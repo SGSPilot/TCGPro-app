@@ -132,8 +132,6 @@ No. On the first screen choose **I already have a licence key or an order number
 
 Questions or a problem? Use the contact form: **https://mytcgpro.com/pages/contact**
 
-There is also a Discord community for TCGPro users: **https://discord.gg/pTQKMzCyY**
-
 Never send your password or recovery key — you will never be asked for them.
 
 ---
