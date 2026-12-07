@@ -17,8 +17,8 @@
 1. **Starting.** The first time you open TCGPro, type your email and press *Start my free trial*. You get 14 days with everything working. No card is needed. You get one trial per person and per computer.
 2. **During the trial** a bar at the top shows the days left. *Subscribe* is there any time you want it.
 3. **Subscribing.** Choose *Yearly* or *Monthly*, press *Continue to payment*, and pay on the secure payment page that opens in your browser. Come back to TCGPro: it notices the payment by itself (or press *I have paid, check now*).
-4. **Managing it.** *Settings › About › Subscription* shows your plan and renewal date, and has *Update payment method*, *Cancel subscription* and *Invoices and details*. If you cancel, TCGPro keeps working until the end of the period you paid for.
-5. **Your licence key** is shown there too. Keep it: it lets you use TCGPro on a new computer (up to 2 computers at a time). Choose *I already have a licence key* on the first screen of the new computer.
+4. **Managing it.** Open *Settings*, press *Advanced settings* and choose the *About* tab. The *Subscription* panel there shows your plan and renewal date, and has *Update payment method*, *Cancel subscription* and *Invoices and details*. If you cancel, TCGPro keeps working until the end of the period you paid for.
+5. **Your licence key** is shown there too. Keep it: it lets you use TCGPro on a new computer (up to 2 computers at a time). Choose *I already have a licence key or an order number* on the first screen of the new computer.
 6. **If the trial or subscription ends, TCGPro does not lock.** It opens *read-only*: you can look at everything and export it (Reports as PDF or Excel, backups), but you cannot add or change things until you subscribe again. Your data is never deleted or held back.
 7. **If a payment fails,** TCGPro keeps working for a week while the payment is retried, and the top bar asks you to update your payment method.
 
@@ -30,9 +30,9 @@ People who bought TCGPro earlier with a licence key keep it. Their licence is no
 
 1. Press **Sync Cardmarket** (Dashboard) or **Sync from Cardmarket** (Inventory, top right). In the Mac app everything happens inside TCGPro: Cardmarket is read in the background and the progress is shown in the sync window, and there is nothing to install. On Windows a small browser extension does the reading instead - see the Windows note under point 3.
 2. The first time, and now and then afterwards, Cardmarket may ask for you. A small Cardmarket window then appears by itself: log in, or tick Cardmarket's "Verify you are human" box. The sync carries on by itself right after, and the window disappears again. TCGPro remembers your Cardmarket login.
-3. The stock for all three games is read automatically. Keep TCGPro open until the window says *Sync finished*.
+3. The stock for Riftbound, Pokémon and One Piece is read automatically. Each listed card then shows the name exactly as Cardmarket writes it (for example *Articuno (MEW 144)*), Cardmarket's own picture, its collector number and its Cardmarket grade. Stock for other games is not read: add it by hand with *Add cards*. Keep TCGPro open until the window says *Sync finished*.
    (If you open TCGPro from a normal browser instead of the Mac app, the Cardmarket browser extension is used, as before: the app guides you through installing it.)
-   **On Windows** the sync uses the Edge/Chrome extension, not a built-in window. One-time install: open `edge://extensions` (Chrome: `chrome://extensions`), turn on **Developer mode**, click **Load unpacked** and choose the folder `%APPDATA%\TCGBusinessSuite\cardmarket-sync-extension` (TCGPro keeps this copy up to date by itself and it survives moving or updating the app; the Cardmarket page shows the exact folder and has *Open Chrome extensions page* and *Show the folder* buttons — choose the folder it shows you, not a folder inside the one you unzipped). Keep your normal Edge/Chrome signed in to Cardmarket. First run of the Windows app: unzip the download and put the TCGPro folder straight on your C: drive, so that it is `C:\TCGPro` — not your Desktop, not Documents, not a OneDrive folder and not Program Files — then double-click **TCGPro**. If SmartScreen warns, click **More info**, then **Run anyway**.
+   **On Windows** the sync uses the Edge/Chrome extension, not a built-in window. One-time install: open `edge://extensions` (Chrome: `chrome://extensions`), turn on **Developer mode**, click **Load unpacked** and choose the folder `%APPDATA%\TCGBusinessSuite\cardmarket-sync-extension` (TCGPro keeps this copy up to date by itself and it survives moving or updating the app; the Cardmarket page shows the exact folder and has *Open Chrome extensions page* (it opens Edge's page too) and *Show the folder* buttons). Keep your normal Edge/Chrome signed in to Cardmarket. First run of the Windows app: if SmartScreen warns, click **More info**, then **Run anyway**. Unzip the whole folder to `C:\TCGPro`, not to the Desktop, Documents, a OneDrive folder or Program Files, and double-click `TCGPro.exe`. To update later, close TCGPro, delete the old TCGPro folder and unzip the new one in its place: unzipping on top of the old folder makes TCGPro refuse to start. Your data is kept separately and is not touched.
 4. **Review changes**:
    - *On Cardmarket but not in your inventory*: tick entries (or none for all), then use **Add to inventory…** and choose how to set their cost.
    - *Not matched to the catalog*: refresh price data in Settings, then sync again.
@@ -49,14 +49,14 @@ The first sync shows all your current Cardmarket stock as "not in your inventory
    - **Type:** individual cards or a collection purchase.
    - **Total paid**.
    - For collections, optionally what the **seller asked**.
-2. **Cards:** search by name or collector number, for example `OP01-001`, `MEW 144`, `OGN 056` or `Charizard ex`. You can filter by game.
-   - Each result shows the set (when known), the number, the Cardmarket product ID, the date it was added and the current trend price. These help you pick the right version.
+2. **Cards and sealed products:** search by name or collector number, for example `OP01-001`, `MEW 144`, `OGN 056` or `Charizard ex`. You can filter by game, and by *Cards* or *Sealed*. Without a game chosen, the games switched on in *Settings › Games* are searched.
+   - Each result shows the set (when known), the number, the Cardmarket product ID, the date it was added and the current trend price. Sealed products also show a *Sealed* tag and their Cardmarket category. These help you pick the right version.
    - **Not in the catalog?** Choose *Add it manually*. You can later link it to the catalog from *Settings › Price data & catalog › Manual cards*, or from the card's page. Its stock, lots, sales and manual prices move with it.
    - For each line, set the condition, language, foil and quantity. Under *Notes / defects / more* you can add the edition, another attribute (Reverse Holo, Alt Art…), defects and notes.
 3. **How to split the cost.** Every copy needs a cost, so that your profit can be worked out:
-   - *By market value* (recommended): the total is split in proportion to each card's market value. Every card needs a usable price.
+   - *By market value (best)*: the total is split in proportion to each card's market value. Every card needs a usable price.
    - *Equally per copy*.
-   - *I'll enter the cost per line*: the line costs must add up to the total.
+   - *I enter each line*: the line costs must add up to the total.
 4. **Check & save** shows an indicative market value against what you pay.
 
 Grouping is automatic. The same card in the same condition, language, edition, foil, signed and altered state goes into one inventory entry. Copies that differ in any of these get a separate entry.
@@ -71,17 +71,56 @@ Grouping is automatic. The same card in the same condition, language, edition, f
 
 ---
 
+## Games, sealed products and the TCGplayer catalog
+
+### Choosing your games
+
+TCGPro knows 16 games. Riftbound, Pokémon and One Piece are on from the start. The other 13, such as Magic: The Gathering, Yu-Gi-Oh! and Lorcana, are off until you switch them on.
+
+1. Open *Settings › Games*.
+2. Switch on the games you sell and press **Save games**.
+3. TCGPro downloads each game's products and prices from Cardmarket's public catalog and price-guide files, in the background. Large games such as Magic have over 125,000 products, so it takes a few minutes. The game is then refreshed like the others.
+
+Switching a game off deletes nothing. The game stops being refreshed and leaves the game lists. A game with copies in stock cannot be switched off, and at least one game must stay on.
+
+**Sync from Cardmarket** reads your stock for Riftbound, Pokémon and One Piece only. For the other games, add your stock by hand with *Add cards*.
+
+### Sealed products
+
+For every game that is on, the catalog also holds Cardmarket's non-single products with their Cardmarket prices: boosters, displays, box sets, tins, Elite Trainer Boxes, decks, card sets, lots and more. The same search finds them. They carry a **Sealed** tag and Cardmarket's own category word, for example *Booster*. Use **All / Cards / Sealed** to narrow the search.
+
+### Set names
+
+Cardmarket's public files give a set number but no set name. For the 13 other games TCGPro reads the name from Cardmarket's own sealed-product names when it is certain: "Innistrad: Full Set" names the set *Innistrad*. When that is not possible and the set is the same set in TCGplayer's catalog, TCGplayer's name for it is used. Otherwise the set name stays empty rather than guessed.
+
+### TCGplayer (US market)
+
+A copy of TCGplayer's catalog for the 16 games ships with TCGPro. It comes from tcgcsv.com, a public daily copy. When a Cardmarket card can be tied to a TCGplayer product with certainty, it gains:
+
+- the collector number and rarity, for the 13 other games, where Cardmarket's file had none;
+- TCGplayer's product picture, when the card has no picture from another source;
+- on the card's page, the printings TCGplayer sells (Normal, Holofoil, Foil, 1st Edition…);
+- the US market price per printing, in US dollars, with the time it was fetched;
+- an **Open on TCGplayer** link.
+
+When a card cannot be tied with certainty, none of this is shown. No look-alike pictures are used. Sealed products are not tied to TCGplayer.
+
+US prices are for information only: stock value, recommendations and reports keep using Cardmarket prices in euros. They are fetched when you open the card and, in the background, for the sets you hold in stock, at most once a day per set.
+
+Nothing is scraped from any website, and no login is used for any of this.
+
 ## Inventory
 
 - Tabs per game, plus *All games*.
 - The search box matches the name, collector number or set.
-- **Filters** can be combined: condition, language, edition, foil, listing status, quantity range, average cost range and market price range.
-- **Trend** is the current Cardmarket reference. *▲ old* means the price data is more than 7 days old.
-- Tick several cards and use *Recalculate recommended prices* to reprice them in one go.
+- **Filters** can be combined: product type (cards or sealed), condition, language, edition, foil, listing status, quantity range, average cost range and market price range.
+- **Trend** is the current Cardmarket reference.
+- Tick several cards and use *Recalculate prices* to reprice them in one go.
 
 ### A card's page
 
 - **Market reference:** the price, its source and timestamp, the lowest listing, the 1/7/30-day averages and the trend history (recorded from the day you hold the card). You can override it with a manual value.
+- **TCGplayer (US market):** shown when the card is tied to TCGplayer's catalog with certainty. US prices in US dollars per printing, for information only. See *Games, sealed products and the TCGplayer catalog*.
 - **Recommended prices** are calculated separately for Cardmarket and eBay. Each shows every step:
   - reference × condition factor × strategy %;
   - optionally undercutting the lowest listing;
@@ -230,9 +269,9 @@ Print the buyers' addresses on small labels, several to an A4 sheet, instead of 
 2. On eBay, copy the buyer's address and paste it into **Add the buyers' addresses**. To add several at once, leave an empty line between them. Press **Add to the list**.
 3. Tick the labels to print. Each label is 13 × 6 cm: **paper sideways** fits 6 per sheet, **paper upright** fits 4.
 4. Using a sheet you already started? Choose **First label goes in position** so the first free place is used and no paper is wasted.
-5. Press **Make the PDF**, open it and print at 100% (actual size, not "fit to page"). Printed labels move to *Printed*, where **Print again** brings one back.
+5. Press **Make the PDF**, open it and print at 100% (actual size, not "fit to page").
 
-The addresses stay on this computer: they are not sent anywhere and are never written to the history or the audit log. Printed labels are deleted automatically.
+The addresses stay on this computer: they are not sent anywhere and not written to the history. **Delete the labels from the app after making the PDF** is ticked to start with, so the addresses are removed as soon as the PDF has really been saved — on a Mac the moment the file is written, anywhere else once you confirm it downloaded. Untick it and the labels stay in the list instead.
 
 ## Finance
 
@@ -257,22 +296,25 @@ Tracks cards you send to a grading company.
 
 ## eBay plan
 
-A plan for building up your eBay sales.
+A plan for building up your eBay sales. Open it from *Goals* with the **eBay plan** button.
 
-- At the top you see your goal (number of eBay sales by a date) and how many stock lines are marked as listed on eBay.
+- At the top you see your goal (number of eBay sales by a date) and how many stock lines are marked as listed on eBay. **Change goal** (Goals › eBay plan › Change goal) sets the target, the date and your postage per order.
 - Pick a tab: **Live on eBay now**, **Fast sales**, **Middle** or **Premium**, or **All**. Each card shows a suggested price, what you keep after fee and postage, and a link to what it sold for on eBay.
 - Type the sold price you find as a comparison and press **Save**; the suggested price then follows it.
-- To update the list of live listings, open *Update from eBay*, paste your Active listings and press the button. Prices are suggestions: you stay in control.
+- To update the list of live listings, open *Update from eBay*, paste your Active listings and press the button. This reader understands the French eBay Seller Hub page (eBay.fr) only; on another eBay site, keep your listings up to date by hand. Prices are suggestions: you stay in control.
 
 ---
 
 ## Settings
 
+Four tabs show at first: Fees, Games, Backup & restore and Security & devices. Press **Advanced settings** to see the others.
+
 | Tab | What you set |
 |---|---|
 | Fees | Cardmarket, eBay and Vinted fee % and fixed amounts, where you verified them, a "confirmed" tick; shipping on every order; the optional eBay shipping adjustment (starts at €0) |
 | eBay | Your eBay site and, only if you want automatic eBay orders and the List on eBay button, your eBay developer keys (connect once; eBay asks you to approve reading orders and managing listings; TCGPro creates a listing only when you press List on eBay; with that permission it also keeps your eBay quantities equal to your stock by itself). This is advanced and optional: eBay may ask for extra approval before it gives out production keys, and if that happens you can skip it and type eBay sales by hand |
-| Reference data | The card reference pack and its update |
+| Reference data | The card reference pack (Pokémon, Riftbound and One Piece) and its update |
+| Games | Which of the 16 games are switched on; products loaded and copies in stock per game |
 | Pricing | Pricing strategies (% of reference per marketplace, undercut lowest listing, rounding, minimum price); rules per game and/or price range; condition factors |
 | Price data & catalog | Download status per game and *Refresh*; when prices count as stale or volatile; improving the catalog from a Cardmarket stock export; linking manual cards |
 | Acquisitions & aging | Which purchase fields are required, optional or hidden; slow-moving threshold and price-cut steps |
@@ -290,4 +332,4 @@ Strategy choice works in this order:
 
 ## Contact
 
-Questions, a problem, or something that does not work? Use the contact form at https://mytcgpro.com/pages/contact. Tell us your TCGPro version (Settings, About) and what you see on screen. Please never send your password or your recovery key: we will never ask for them.
+Questions, a problem, or something that does not work? Use the contact form at https://mytcgpro.com/pages/contact. Tell us your TCGPro version (Settings › Advanced settings › About) and what you see on screen. Please never send your password or your recovery key: we will never ask for them.

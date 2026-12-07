@@ -22,7 +22,7 @@ Run your card business without the spreadsheets. Mac and Windows.
 
 <p align="center"><sub>Sample data.</sub></p>
 
-A desktop app for Pokémon, One Piece and Riftbound sellers. It syncs your Cardmarket stock, lists on eBay in two clicks and shows your profit after fees.
+A desktop app for trading card sellers, covering 16 games. It syncs your Cardmarket stock for Riftbound, Pokémon and One Piece, lists on eBay in two clicks and shows your profit after fees.
 
 **Free to download, free for 14 days, no card.** Install it, then decide.
 
@@ -30,7 +30,8 @@ A desktop app for Pokémon, One Piece and Riftbound sellers. It syncs your Cardm
 
 ## What it does
 
-- **Cardmarket stock sync** — press Sync and TCGPro reads your own stock, read-only. No retyping.
+- **Cardmarket stock sync** — press Sync and TCGPro reads your own stock for Riftbound, Pokémon and One Piece, read-only. No retyping. Other games are added by hand. Synced cards show Cardmarket's own name and picture.
+- **16 games, sealed products, US prices** — Riftbound, Pokémon and One Piece are on from the start; switch on the other 13, such as Magic: The Gathering, Yu-Gi-Oh! and Lorcana, in Settings › Games. Boosters, displays and Elite Trainer Boxes are in the catalogue. TCGplayer's US market prices, in dollars per printing, show when a card can be tied to it with certainty.
 - **List on eBay in two clicks** — with your own eBay keys, TCGPro fills in the title, item specifics, price and description, and reads your orders and fees. Without them, a copy-and-paste listing helper.
 - **Real profit, not guesses** — FIFO cost of every card sold, after fees and postage.
 - **Inventory in order** — every card, condition and quantity, with its cost and Cardmarket price.
