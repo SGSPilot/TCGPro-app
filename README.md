@@ -104,7 +104,7 @@ Internet needed for the trial, the subscription and prices.
 
 ## Privacy
 
-Your stock, costs and sales stay on your own computer, encrypted with your password and a recovery key only you hold. Nothing is sent to us but your email, your licence key and a code for your computer. Cardmarket is read, never written. Full detail: the [privacy policy](https://mytcgpro.com/policies/privacy-policy).
+Your stock, costs and sales stay on your own computer, encrypted with your password and a recovery key only you hold. We receive only what the licence needs (your email, your licence key, a code and the name of your computer, and the app version), plus one anonymous count the first time TCGPro opens. Cardmarket is read, never written. Full detail: the [privacy policy](https://mytcgpro.com/policies/privacy-policy).
 
 ## FAQ
 
